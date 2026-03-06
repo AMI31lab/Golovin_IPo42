@@ -1,0 +1,2 @@
+wwwroot\index.html
+D:\Projects\golovin\wwwroot\index.html
